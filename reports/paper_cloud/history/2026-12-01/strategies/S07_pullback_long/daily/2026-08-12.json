@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261201T100856Z_037f64c010",
+  "day": "2026-08-12",
+  "strategy_id": "S07_pullback_long",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 98072.12320081318,
+  "cash": 86489.1930555495,
+  "gross_exposure": 11582.930145263672,
+  "dd_from_peak": -0.022310800344247705,
+  "n_positions": 2,
+  "n_fills": 2,
+  "n_buys": 1,
+  "n_sells": 1,
+  "commission": 18.0,
+  "fees": 0.3969922101339814,
+  "slippage_est": 94.38383353490815,
+  "turnover": 11582.930145263672,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-08-12T09:45:00+00:00",
+      "ticker": "GOOGL",
+      "side": "buy",
+      "qty": 17.0,
+      "price": 346.51778651161277,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-08-12T15:45:00+00:00",
+      "ticker": "XOM",
+      "side": "sell",
+      "qty": 42.0,
+      "price": 159.6541414074076,
+      "commission": 1.0,
+      "fees": 0.06061579151288895
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-01T10:08:59.391132+00:00"
+}
