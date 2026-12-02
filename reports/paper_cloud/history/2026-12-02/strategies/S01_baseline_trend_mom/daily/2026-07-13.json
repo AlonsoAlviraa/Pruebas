@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261202T165916Z_530332b543",
+  "day": "2026-07-13",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100598.08847130004,
+  "cash": 89589.71859825317,
+  "gross_exposure": 11008.369873046875,
+  "dd_from_peak": -0.014287844095381197,
+  "n_positions": 4,
+  "n_fills": 1,
+  "n_buys": 1,
+  "n_sells": 0,
+  "commission": 36.0,
+  "fees": 0.4057329757033357,
+  "slippage_est": 94.19064865531917,
+  "turnover": 11008.369873046875,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-07-13T09:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "buy",
+      "qty": 14.0,
+      "price": 208.6651174406248,
+      "commission": 1.0,
+      "fees": 0.0
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-02T16:59:21.222112+00:00"
+}

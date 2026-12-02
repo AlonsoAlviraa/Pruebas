@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261202T165921Z_ff75db7569",
+  "day": "2026-08-27",
+  "strategy_id": "S02_no_extension",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101211.62852586606,
+  "cash": 81845.55867112974,
+  "gross_exposure": 19366.069854736328,
+  "dd_from_peak": -0.008116381410092077,
+  "n_positions": 5,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 27.0,
+  "fees": 0.3865577293504683,
+  "slippage_est": 95.6336919085891,
+  "turnover": 19366.069854736328,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-08-27T15:45:00+00:00",
+      "ticker": "XOM",
+      "side": "sell",
+      "qty": 26.0,
+      "price": 156.80465448704206,
+      "commission": 1.0,
+      "fees": 0.03693136813330475
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-02T16:59:24.851680+00:00"
+}

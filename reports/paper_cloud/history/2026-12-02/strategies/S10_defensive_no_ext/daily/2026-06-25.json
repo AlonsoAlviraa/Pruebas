@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261202T165948Z_6cb06ea993",
+  "day": "2026-06-25",
+  "strategy_id": "S10_defensive_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101600.99579047112,
+  "cash": 97579.55584906487,
+  "gross_exposure": 4021.43994140625,
+  "dd_from_peak": -0.003930654252185417,
+  "n_positions": 1,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 17.0,
+  "fees": 0.284372297416568,
+  "slippage_est": 60.71289077484377,
+  "turnover": 4021.43994140625,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-06-25T15:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "sell",
+      "qty": 13.0,
+      "price": 277.9896635127718,
+      "commission": 1.0,
+      "fees": 0.031068925005328266
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-02T16:59:51.702545+00:00"
+}

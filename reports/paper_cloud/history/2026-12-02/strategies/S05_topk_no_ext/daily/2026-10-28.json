@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261202T165934Z_06542c4260",
+  "day": "2026-10-28",
+  "strategy_id": "S05_topk_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101681.0975086885,
+  "cash": 89131.09721877151,
+  "gross_exposure": 12550.000289916992,
+  "dd_from_peak": -0.004027283616133803,
+  "n_positions": 2,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 32.0,
+  "fees": 0.7856534989416096,
+  "slippage_est": 180.00164872093893,
+  "turnover": 12550.000289916992,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-10-28T15:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "sell",
+      "qty": 18.0,
+      "price": 343.62368590227845,
+      "commission": 1.0,
+      "fees": 0.05246981076992809
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-02T16:59:37.767700+00:00"
+}
