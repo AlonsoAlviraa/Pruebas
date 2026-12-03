@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261203T210817Z_24a1afe2d7",
+  "day": "2026-06-25",
+  "strategy_id": "S04_qqq_gate",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100535.73996067607,
+  "cash": 96514.30001926982,
+  "gross_exposure": 4021.43994140625,
+  "dd_from_peak": -0.016938149047633466,
+  "n_positions": 1,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 33.0,
+  "fees": 0.5360818363256441,
+  "slippage_est": 121.79149596363976,
+  "turnover": 4021.43994140625,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-06-25T15:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "sell",
+      "qty": 13.0,
+      "price": 275.032326666753,
+      "commission": 1.0,
+      "fees": 0.030761361973342314
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-03T21:08:19.569304+00:00"
+}
