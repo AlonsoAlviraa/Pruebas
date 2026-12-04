@@ -1,0 +1,55 @@
+{
+  "run_id": "paper_20261204T104728Z_c4f08aaaf9",
+  "day": "2026-10-29",
+  "strategy_id": "S02_no_extension",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100731.16452693741,
+  "cash": 89549.95432185929,
+  "gross_exposure": 11181.210205078125,
+  "dd_from_peak": -0.012078238574418032,
+  "n_positions": 3,
+  "n_fills": 3,
+  "n_buys": 2,
+  "n_sells": 1,
+  "commission": 53.0,
+  "fees": 0.8562080238231717,
+  "slippage_est": 182.35943210076275,
+  "turnover": 11181.210205078125,
+  "n_orders": 3,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-10-29T09:45:00+00:00",
+      "ticker": "MSFT",
+      "side": "buy",
+      "qty": 7.0,
+      "price": 540.5441053718195,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-10-29T09:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "buy",
+      "qty": 11.0,
+      "price": 348.2088017193134,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-10-29T15:45:00+00:00",
+      "ticker": "XOM",
+      "side": "sell",
+      "qty": 25.0,
+      "price": 183.18001303962,
+      "commission": 1.0,
+      "fees": 0.040786002607924005
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-04T10:47:36.465693+00:00"
+}

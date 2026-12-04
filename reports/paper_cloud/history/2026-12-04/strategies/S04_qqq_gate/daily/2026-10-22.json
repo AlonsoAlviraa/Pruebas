@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261204T104744Z_eb87505da5",
+  "day": "2026-10-22",
+  "strategy_id": "S04_qqq_gate",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 99010.95671388983,
+  "cash": 87925.40646669744,
+  "gross_exposure": 11085.550247192383,
+  "dd_from_peak": -0.03184783437160532,
+  "n_positions": 3,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 79.0,
+  "fees": 1.2464909805825852,
+  "slippage_est": 274.0085196890425,
+  "turnover": 11085.550247192383,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-10-22T15:45:00+00:00",
+      "ticker": "XOM",
+      "side": "sell",
+      "qty": 24.0,
+      "price": 178.12305189523647,
+      "commission": 1.0,
+      "fees": 0.0381836259638854
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-04T10:47:55.551957+00:00"
+}

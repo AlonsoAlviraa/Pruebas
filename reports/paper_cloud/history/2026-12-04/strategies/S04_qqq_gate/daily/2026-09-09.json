@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261204T104744Z_eb87505da5",
+  "day": "2026-09-09",
+  "strategy_id": "S04_qqq_gate",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 99053.44879507583,
+  "cash": 80297.90910696548,
+  "gross_exposure": 18755.53968811035,
+  "dd_from_peak": -0.031432336917710746,
+  "n_positions": 5,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 59.0,
+  "fees": 0.8925643196514473,
+  "slippage_est": 203.53371179462556,
+  "turnover": 18755.53968811035,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-09-09T15:45:00+00:00",
+      "ticker": "JPM",
+      "side": "sell",
+      "qty": 10.0,
+      "price": 354.497155404314,
+      "commission": 1.0,
+      "fees": 0.030019772432345118
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-04T10:47:55.539293+00:00"
+}

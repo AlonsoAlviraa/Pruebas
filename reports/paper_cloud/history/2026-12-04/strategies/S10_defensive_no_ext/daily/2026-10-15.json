@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261204T104821Z_b753c819a3",
+  "day": "2026-10-15",
+  "strategy_id": "S10_defensive_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100755.17814703865,
+  "cash": 92809.75813361091,
+  "gross_exposure": 7945.420013427734,
+  "dd_from_peak": -0.010475442019185266,
+  "n_positions": 2,
+  "n_fills": 2,
+  "n_buys": 0,
+  "n_sells": 2,
+  "commission": 52.0,
+  "fees": 0.8513183809625242,
+  "slippage_est": 179.53620039027086,
+  "turnover": 7945.420013427734,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-10-15T15:45:00+00:00",
+      "ticker": "XOM",
+      "side": "sell",
+      "qty": 25.0,
+      "price": 174.5751787232522,
+      "commission": 1.0,
+      "fees": 0.03906503574465044
+    },
+    {
+      "ts": "2026-10-15T15:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "sell",
+      "qty": 17.0,
+      "price": 214.79098338153065,
+      "commission": 1.0,
+      "fees": 0.03203357373988817
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-04T10:48:30.282484+00:00"
+}

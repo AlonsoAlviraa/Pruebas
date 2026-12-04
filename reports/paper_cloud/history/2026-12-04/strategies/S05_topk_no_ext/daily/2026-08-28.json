@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261204T104755Z_1f24f595be",
+  "day": "2026-08-28",
+  "strategy_id": "S05_topk_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101090.14298190089,
+  "cash": 83014.10283602687,
+  "gross_exposure": 18076.040145874023,
+  "dd_from_peak": -0.004172287292280363,
+  "n_positions": 3,
+  "n_fills": 1,
+  "n_buys": 1,
+  "n_sells": 0,
+  "commission": 19.0,
+  "fees": 0.42217495956298223,
+  "slippage_est": 96.65566563317324,
+  "turnover": 18076.040145874023,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-08-28T09:45:00+00:00",
+      "ticker": "AMZN",
+      "side": "buy",
+      "qty": 23.0,
+      "price": 258.4750018328422,
+      "commission": 1.0,
+      "fees": 0.0
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-04T10:48:03.900039+00:00"
+}

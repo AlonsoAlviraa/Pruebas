@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261204T104728Z_c4f08aaaf9",
+  "day": "2026-05-12",
+  "strategy_id": "S02_no_extension",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101370.90865350119,
+  "cash": 84119.35866570822,
+  "gross_exposure": 17251.54998779297,
+  "dd_from_peak": -0.00027740829489208974,
+  "n_positions": 4,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 10.0,
+  "fees": 0.0978773133436818,
+  "slippage_est": 34.67821510015736,
+  "turnover": 17251.54998779297,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-05-12T15:45:00+00:00",
+      "ticker": "JPM",
+      "side": "sell",
+      "qty": 12.0,
+      "price": 298.062616944639,
+      "commission": 1.0,
+      "fees": 0.030606011226685343
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-04T10:47:36.425165+00:00"
+}
