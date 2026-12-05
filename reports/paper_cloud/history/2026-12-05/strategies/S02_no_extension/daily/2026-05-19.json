@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261205T030117Z_f8611c003a",
+  "day": "2026-05-19",
+  "strategy_id": "S02_no_extension",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101708.47563511436,
+  "cash": 93160.17554050987,
+  "gross_exposure": 8548.300094604492,
+  "dd_from_peak": -0.0024932535718250604,
+  "n_positions": 2,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 14.0,
+  "fees": 0.21118163585058325,
+  "slippage_est": 49.19391663784742,
+  "turnover": 8548.300094604492,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-05-19T15:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "sell",
+      "qty": 20.0,
+      "price": 217.65647969019028,
+      "commission": 1.0,
+      "fees": 0.03814503675043045
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-05T03:01:19.827536+00:00"
+}
