@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261208T071529Z_7f0dcf1e95",
+  "day": "2026-06-03",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100740.7798209388,
+  "cash": 91759.75980140755,
+  "gross_exposure": 8981.02001953125,
+  "dd_from_peak": -0.010141910941151688,
+  "n_positions": 3,
+  "n_fills": 2,
+  "n_buys": 0,
+  "n_sells": 2,
+  "commission": 27.0,
+  "fees": 0.3062617578059576,
+  "slippage_est": 70.02527585139566,
+  "turnover": 8981.02001953125,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-06-03T15:45:00+00:00",
+      "ticker": "AMZN",
+      "side": "sell",
+      "qty": 11.0,
+      "price": 252.36304612245416,
+      "commission": 1.0,
+      "fees": 0.02403394805877597
+    },
+    {
+      "ts": "2026-06-03T15:45:00+00:00",
+      "ticker": "MSFT",
+      "side": "sell",
+      "qty": 6.0,
+      "price": 431.8684803842985,
+      "commission": 1.0,
+      "fees": 0.021725687058446328
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-08T07:15:38.470292+00:00"
+}

@@ -4,6 +4,7 @@ Free multi-strategy paper runs (GitHub Actions). Virtual capital only.
 
 | Date | N strats | Top strategy | Return | Link |
 |------|----------|--------------|--------|------|
+| 2026-12-08 | 10 | `S09_qqq_bh_proxy` | 8.70% | [open](history/2026-12-08/SUMMARY.md) |
 | 2026-12-05 | 10 | `S09_qqq_bh_proxy` | 10.71% | [open](history/2026-12-05/SUMMARY.md) |
 | 2026-12-04 | 10 | `S09_qqq_bh_proxy` | 11.39% | [open](history/2026-12-04/SUMMARY.md) |
 | 2026-12-03 | 10 | `S09_qqq_bh_proxy` | 11.39% | [open](history/2026-12-03/SUMMARY.md) |
