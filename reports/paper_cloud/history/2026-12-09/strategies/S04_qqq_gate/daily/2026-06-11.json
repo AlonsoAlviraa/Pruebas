@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261209T060301Z_a2c8ca5065",
+  "day": "2026-06-11",
+  "strategy_id": "S04_qqq_gate",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100553.48784263618,
+  "cash": 96791.60795982368,
+  "gross_exposure": 3761.8798828125,
+  "dd_from_peak": -0.01676446493292716,
+  "n_positions": 1,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 31.0,
+  "fees": 0.5053204617449176,
+  "slippage_est": 113.75264896805476,
+  "turnover": 3761.8798828125,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-06-11T15:45:00+00:00",
+      "ticker": "GOOGL",
+      "side": "sell",
+      "qty": 10.0,
+      "price": 349.81309003165563,
+      "commission": 1.0,
+      "fees": 0.02964504720253245
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-09T06:03:05.554168+00:00"
+}

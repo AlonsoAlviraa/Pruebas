@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261209T060322Z_153d791a09",
+  "day": "2026-05-01",
+  "strategy_id": "S10_defensive_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101073.93936491462,
+  "cash": 93402.33914518806,
+  "gross_exposure": 7671.6002197265625,
+  "dd_from_peak": -0.00017568338374318593,
+  "n_positions": 2,
+  "n_fills": 2,
+  "n_buys": 1,
+  "n_sells": 1,
+  "commission": 10.0,
+  "fees": 0.14171209967275733,
+  "slippage_est": 31.361598844859344,
+  "turnover": 7671.6002197265625,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-05-01T09:45:00+00:00",
+      "ticker": "JPM",
+      "side": "buy",
+      "qty": 12.0,
+      "price": 314.13839337441027,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-05-01T15:45:00+00:00",
+      "ticker": "GOOGL",
+      "side": "sell",
+      "qty": 12.0,
+      "price": 385.45858589842703,
+      "commission": 1.0,
+      "fees": 0.038996024246249
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-09T06:03:25.990324+00:00"
+}

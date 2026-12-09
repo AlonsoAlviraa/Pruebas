@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261209T060313Z_696516c876",
+  "day": "2026-09-23",
+  "strategy_id": "S07_pullback_long",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 98923.89202456293,
+  "cash": 75555.45238833246,
+  "gross_exposure": 23368.43963623047,
+  "dd_from_peak": -0.019957883219223205,
+  "n_positions": 4,
+  "n_fills": 1,
+  "n_buys": 1,
+  "n_sells": 0,
+  "commission": 24.0,
+  "fees": 0.5059319770272197,
+  "slippage_est": 122.11285261212836,
+  "turnover": 23368.43963623047,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-09-23T09:45:00+00:00",
+      "ticker": "JPM",
+      "side": "buy",
+      "qty": 17.0,
+      "price": 337.81256834433384,
+      "commission": 1.0,
+      "fees": 0.0
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-09T06:03:17.099857+00:00"
+}

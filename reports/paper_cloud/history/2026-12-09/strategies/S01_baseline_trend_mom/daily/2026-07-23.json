@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261209T060248Z_5e8d10a71b",
+  "day": "2026-07-23",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100364.06885812842,
+  "cash": 91747.28895090186,
+  "gross_exposure": 8616.779907226562,
+  "dd_from_peak": -0.013843389405384765,
+  "n_positions": 3,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 39.0,
+  "fees": 0.4507925840398181,
+  "slippage_est": 104.25398468912732,
+  "turnover": 8616.779907226562,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-07-23T15:45:00+00:00",
+      "ticker": "META",
+      "side": "sell",
+      "qty": 4.0,
+      "price": 607.4365138810858,
+      "commission": 1.0,
+      "fees": 0.020101968444194748
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-09T06:02:54.328381+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "run_id": "paper_20261209T060322Z_153d791a09",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "strategy_id": "S10_defensive_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "days": 2,
+  "start_equity": 100301.97872010493,
+  "end_equity": 100301.97872010493,
+  "week_return": 0.0,
+  "max_dd": 0.0,
+  "rolling_sharpe_approx": null,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 116.0,
+  "fees": 1.9580480249726204,
+  "slippage_est": 408.2829106648757,
+  "turnover": 0.0,
+  "cost_drag_bps": 52.47,
+  "n_kill_events": 0,
+  "n_rejects": 0,
+  "micro_trade_pct": 0.0,
+  "flags": [
+    "cost drag 52.47 bps \u2014 review slippage/commission"
+  ],
+  "daily": [
+    {
+      "day": "2026-12-07",
+      "equity": 100301.97872010493,
+      "dd_from_peak": -0.014926236394193104,
+      "n_fills": 0,
+      "commission": 58.0
+    },
+    {
+      "day": "2026-12-08",
+      "equity": 100301.97872010493,
+      "dd_from_peak": -0.014926236394193104,
+      "n_fills": 0,
+      "commission": 58.0
+    }
+  ],
+  "generated_at": "2026-12-09T06:03:26.044177+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261209T060301Z_a2c8ca5065",
+  "day": "2026-10-23",
+  "strategy_id": "S04_qqq_gate",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 98944.69145144724,
+  "cash": 91533.3412164619,
+  "gross_exposure": 7411.350234985352,
+  "dd_from_peak": -0.032495652527137264,
+  "n_positions": 2,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 80.0,
+  "fees": 1.276524699715018,
+  "slippage_est": 279.79235027630796,
+  "turnover": 7411.350234985352,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-10-23T15:45:00+00:00",
+      "ticker": "MSFT",
+      "side": "sell",
+      "qty": 7.0,
+      "price": 515.5666377684344,
+      "commission": 1.0,
+      "fees": 0.030033731715032323
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-09T06:03:05.582399+00:00"
+}
