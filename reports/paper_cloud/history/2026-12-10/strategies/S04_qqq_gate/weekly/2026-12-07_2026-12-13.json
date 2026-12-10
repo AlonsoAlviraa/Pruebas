@@ -1,0 +1,52 @@
+{
+  "run_id": "paper_20261210T095534Z_e3b99dc0ed",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "strategy_id": "S04_qqq_gate",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "days": 3,
+  "start_equity": 98893.30022326272,
+  "end_equity": 98893.30022326272,
+  "week_return": 0.0,
+  "max_dd": 0.0,
+  "rolling_sharpe_approx": null,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 246.0,
+  "fees": 4.020206640115151,
+  "slippage_est": 863.2987400505057,
+  "turnover": 0.0,
+  "cost_drag_bps": 112.58,
+  "n_kill_events": 0,
+  "n_rejects": 0,
+  "micro_trade_pct": 0.0,
+  "flags": [
+    "cost drag 112.58 bps \u2014 review slippage/commission"
+  ],
+  "daily": [
+    {
+      "day": "2026-12-07",
+      "equity": 98893.30022326272,
+      "dd_from_peak": -0.03299769064083513,
+      "n_fills": 0,
+      "commission": 82.0
+    },
+    {
+      "day": "2026-12-08",
+      "equity": 98893.30022326272,
+      "dd_from_peak": -0.03299769064083513,
+      "n_fills": 0,
+      "commission": 82.0
+    },
+    {
+      "day": "2026-12-09",
+      "equity": 98893.30022326272,
+      "dd_from_peak": -0.03299769064083513,
+      "n_fills": 0,
+      "commission": 82.0
+    }
+  ],
+  "generated_at": "2026-12-10T09:55:36.582366+00:00"
+}

@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261210T095528Z_b2f5964ecf",
+  "day": "2026-10-22",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 99161.9006978667,
+  "cash": 91012.01051537158,
+  "gross_exposure": 8149.890182495117,
+  "dd_from_peak": -0.02565527720090921,
+  "n_positions": 3,
+  "n_fills": 2,
+  "n_buys": 0,
+  "n_sells": 2,
+  "commission": 85.0,
+  "fees": 1.005123145108211,
+  "slippage_est": 217.9120459421995,
+  "turnover": 8149.890182495117,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-10-22T15:45:00+00:00",
+      "ticker": "XOM",
+      "side": "sell",
+      "qty": 18.0,
+      "price": 178.12305301183167,
+      "commission": 1.0,
+      "fees": 0.02863771963370376
+    },
+    {
+      "ts": "2026-10-22T15:45:00+00:00",
+      "ticker": "AMZN",
+      "side": "sell",
+      "qty": 11.0,
+      "price": 247.9971393753237,
+      "commission": 1.0,
+      "fees": 0.023649748265028487
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-10T09:55:30.588954+00:00"
+}

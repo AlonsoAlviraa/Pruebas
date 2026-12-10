@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261210T095539Z_a5ee5f06ab",
+  "day": "2026-08-04",
+  "strategy_id": "S07_pullback_long",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 98505.62101737439,
+  "cash": 92039.30073539197,
+  "gross_exposure": 6466.320281982422,
+  "dd_from_peak": -0.02410170727430072,
+  "n_positions": 1,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 17.0,
+  "fees": 0.3926389804913007,
+  "slippage_est": 91.37466144679539,
+  "turnover": 6466.320281982422,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-08-04T15:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "sell",
+      "qty": 28.0,
+      "price": 211.81283811859186,
+      "commission": 1.0,
+      "fees": 0.052094075738564574
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-10T09:55:41.637598+00:00"
+}
