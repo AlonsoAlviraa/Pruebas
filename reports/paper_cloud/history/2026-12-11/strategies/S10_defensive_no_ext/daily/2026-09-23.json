@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261211T110541Z_b038da382e",
+  "day": "2026-09-23",
+  "strategy_id": "S10_defensive_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100535.05745307865,
+  "cash": 92431.63768379154,
+  "gross_exposure": 8103.419769287109,
+  "dd_from_peak": -0.012636260947940348,
+  "n_positions": 2,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 44.0,
+  "fees": 0.7102271833686234,
+  "slippage_est": 156.73702519534717,
+  "turnover": 8103.419769287109,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-09-23T15:45:00+00:00",
+      "ticker": "GOOGL",
+      "side": "sell",
+      "qty": 11.0,
+      "price": 343.3316272585862,
+      "commission": 1.0,
+      "fees": 0.03203918319875558
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-11T11:05:42.839167+00:00"
+}

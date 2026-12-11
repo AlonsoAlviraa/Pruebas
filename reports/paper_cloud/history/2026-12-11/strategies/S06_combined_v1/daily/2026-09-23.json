@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261211T110535Z_5e52af237f",
+  "day": "2026-09-23",
+  "strategy_id": "S06_combined_v1",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101106.48927019534,
+  "cash": 83218.14951799807,
+  "gross_exposure": 17888.339752197266,
+  "dd_from_peak": -0.012248146500972279,
+  "n_positions": 3,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 31.0,
+  "fees": 0.7364433617072577,
+  "slippage_est": 170.6086725240641,
+  "turnover": 17888.339752197266,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-09-23T15:45:00+00:00",
+      "ticker": "GOOGL",
+      "side": "sell",
+      "qty": 17.0,
+      "price": 338.40243713771946,
+      "commission": 1.0,
+      "fees": 0.04884473145072984
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-11T11:05:37.493663+00:00"
+}

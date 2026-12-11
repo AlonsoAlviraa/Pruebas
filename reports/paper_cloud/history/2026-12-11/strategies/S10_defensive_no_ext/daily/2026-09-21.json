@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261211T110541Z_b038da382e",
+  "day": "2026-09-21",
+  "strategy_id": "S10_defensive_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100721.2920562846,
+  "cash": 88656.0218231303,
+  "gross_exposure": 12065.270233154297,
+  "dd_from_peak": -0.010807234349451411,
+  "n_positions": 3,
+  "n_fills": 1,
+  "n_buys": 1,
+  "n_sells": 0,
+  "commission": 43.0,
+  "fees": 0.6781880001698679,
+  "slippage_est": 150.68468231919545,
+  "turnover": 12065.270233154297,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-09-21T09:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "buy",
+      "qty": 18.0,
+      "price": 223.07376666221865,
+      "commission": 1.0,
+      "fees": 0.0
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-11T11:05:42.838746+00:00"
+}
