@@ -1,0 +1,64 @@
+{
+  "run_id": "paper_20261212T112553Z_3fd754de78",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "strategy_id": "S08_qqq_hold_regime",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "days": 5,
+  "start_equity": 104951.68528055705,
+  "end_equity": 104395.24057840861,
+  "week_return": -0.005301912977013656,
+  "max_dd": -0.030714928097290484,
+  "rolling_sharpe_approx": -0.9420477755862915,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 5.0,
+  "fees": 0.0,
+  "slippage_est": 284.53197123814107,
+  "turnover": 499216.2405395508,
+  "cost_drag_bps": 27.59,
+  "n_kill_events": 0,
+  "n_rejects": 0,
+  "micro_trade_pct": 0.0,
+  "flags": [],
+  "daily": [
+    {
+      "day": "2026-12-07",
+      "equity": 104951.68528055705,
+      "dd_from_peak": -0.1457215312536304,
+      "n_fills": 0,
+      "commission": 1.0
+    },
+    {
+      "day": "2026-12-08",
+      "equity": 105815.03641581096,
+      "dd_from_peak": -0.13869408539753436,
+      "n_fills": 0,
+      "commission": 1.0
+    },
+    {
+      "day": "2026-12-09",
+      "equity": 106428.83982157268,
+      "dd_from_peak": -0.13369789088971196,
+      "n_fills": 0,
+      "commission": 1.0
+    },
+    {
+      "day": "2026-12-10",
+      "equity": 103159.88565897502,
+      "dd_from_peak": -0.16030629788156558,
+      "n_fills": 0,
+      "commission": 1.0
+    },
+    {
+      "day": "2026-12-11",
+      "equity": 104395.24057840861,
+      "dd_from_peak": -0.15025084135306022,
+      "n_fills": 0,
+      "commission": 1.0
+    }
+  ],
+  "generated_at": "2026-12-12T11:25:55.731221+00:00"
+}
