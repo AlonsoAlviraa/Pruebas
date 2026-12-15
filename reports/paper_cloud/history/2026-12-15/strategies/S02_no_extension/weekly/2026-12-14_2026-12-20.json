@@ -1,0 +1,45 @@
+{
+  "run_id": "paper_20261215T153818Z_ace35bdbbe",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "strategy_id": "S02_no_extension",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "days": 2,
+  "start_equity": 100203.02868289645,
+  "end_equity": 100203.02868289645,
+  "week_return": 0.0,
+  "max_dd": 0.0,
+  "rolling_sharpe_approx": null,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 112.0,
+  "fees": 1.894534695632757,
+  "slippage_est": 398.87363674738265,
+  "turnover": 0.0,
+  "cost_drag_bps": 51.17,
+  "n_kill_events": 0,
+  "n_rejects": 0,
+  "micro_trade_pct": 0.0,
+  "flags": [
+    "cost drag 51.17 bps \u2014 review slippage/commission"
+  ],
+  "daily": [
+    {
+      "day": "2026-12-14",
+      "equity": 100203.02868289645,
+      "dd_from_peak": -0.01725933121444201,
+      "n_fills": 0,
+      "commission": 56.0
+    },
+    {
+      "day": "2026-12-15",
+      "equity": 100203.02868289645,
+      "dd_from_peak": -0.01725933121444201,
+      "n_fills": 0,
+      "commission": 56.0
+    }
+  ],
+  "generated_at": "2026-12-15T15:38:22.212252+00:00"
+}
