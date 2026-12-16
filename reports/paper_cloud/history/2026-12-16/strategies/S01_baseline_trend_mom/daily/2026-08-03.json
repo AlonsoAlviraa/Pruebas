@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261216T093641Z_960cba8884",
+  "day": "2026-08-03",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100015.12662564145,
+  "cash": 100015.12662564145,
+  "gross_exposure": 0.0,
+  "dd_from_peak": -0.01727275907281345,
+  "n_positions": 0,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 42.0,
+  "fees": 0.5221058556605587,
+  "slippage_est": 114.68301469724142,
+  "turnover": 2819.4273873892685,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-08-03T15:45:00+00:00",
+      "ticker": "JPM",
+      "side": "sell",
+      "qty": 8.0,
+      "price": 352.42842342365856,
+      "commission": 1.0,
+      "fees": 0.023883419099114147
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-16T09:36:44.230010+00:00"
+}

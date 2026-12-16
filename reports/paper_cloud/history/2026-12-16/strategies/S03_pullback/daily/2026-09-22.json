@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261216T093646Z_e43d310d60",
+  "day": "2026-09-22",
+  "strategy_id": "S03_pullback",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 98807.53182710284,
+  "cash": 89042.90170014971,
+  "gross_exposure": 9764.630126953125,
+  "dd_from_peak": -0.019683266636813634,
+  "n_positions": 2,
+  "n_fills": 2,
+  "n_buys": 1,
+  "n_sells": 1,
+  "commission": 38.0,
+  "fees": 0.7509803839174842,
+  "slippage_est": 175.5421805046694,
+  "turnover": 9764.630126953125,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-09-22T09:45:00+00:00",
+      "ticker": "XOM",
+      "side": "buy",
+      "qty": 31.0,
+      "price": 157.6245238217301,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-09-22T15:45:00+00:00",
+      "ticker": "JPM",
+      "side": "sell",
+      "qty": 14.0,
+      "price": 340.5511951200046,
+      "commission": 1.0,
+      "fees": 0.04046573385344051
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-16T09:36:48.094288+00:00"
+}
