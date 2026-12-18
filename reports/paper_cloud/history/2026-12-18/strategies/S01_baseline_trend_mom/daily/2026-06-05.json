@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261218T005702Z_1e0a17eb2a",
+  "day": "2026-06-05",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100768.6638073628,
+  "cash": 91935.69389769483,
+  "gross_exposure": 8832.969909667969,
+  "dd_from_peak": -0.011047178275570446,
+  "n_positions": 3,
+  "n_fills": 2,
+  "n_buys": 1,
+  "n_sells": 1,
+  "commission": 33.0,
+  "fees": 0.38294763266846765,
+  "slippage_est": 89.02711876818933,
+  "turnover": 8832.969909667969,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-06-05T09:45:00+00:00",
+      "ticker": "JPM",
+      "side": "buy",
+      "qty": 9.0,
+      "price": 314.47858926055426,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-06-05T15:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "sell",
+      "qty": 14.0,
+      "price": 209.18278733894303,
+      "commission": 1.0,
+      "fees": 0.025752472181961618
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-18T00:57:08.394398+00:00"
+}

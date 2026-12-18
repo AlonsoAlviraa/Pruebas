@@ -1,0 +1,39 @@
+{
+  "run_id": "paper_20261218T005739Z_8544d6bd47",
+  "day": "2026-05-21",
+  "strategy_id": "S09_qqq_bh_proxy",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 122289.42587071139,
+  "cash": 2251.7442300863913,
+  "gross_exposure": 120037.681640625,
+  "dd_from_peak": -0.007201332657956971,
+  "n_positions": 1,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 1.0,
+  "fees": 0.0,
+  "slippage_est": 58.619051163608674,
+  "turnover": 120037.681640625,
+  "n_orders": 0,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [],
+  "positions": [
+    {
+      "run_id": "paper_20261218T005739Z_8544d6bd47",
+      "ticker": "QQQ",
+      "qty": 168.0,
+      "avg_px": 581.8289033923429,
+      "stop": 547.9371168702341,
+      "hard_stop": 58.18289033923428,
+      "opened_at": "2026-04-01T09:45:00+00:00",
+      "bars_held": 181,
+      "meta_json": "{}"
+    }
+  ],
+  "notes": [],
+  "generated_at": "2026-12-18T00:57:41.558631+00:00"
+}
