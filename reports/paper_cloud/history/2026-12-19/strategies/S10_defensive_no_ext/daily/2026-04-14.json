@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261219T005138Z_14c3945804",
+  "day": "2026-04-14",
+  "strategy_id": "S10_defensive_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100175.56099730555,
+  "cash": 88009.37113219325,
+  "gross_exposure": 12166.189865112305,
+  "dd_from_peak": 0.0,
+  "n_positions": 3,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 5.0,
+  "fees": 0.033610162122423945,
+  "slippage_est": 15.297101656296405,
+  "turnover": 12166.189865112305,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-04-14T15:45:00+00:00",
+      "ticker": "XOM",
+      "side": "sell",
+      "qty": 25.0,
+      "price": 147.30081061211973,
+      "commission": 1.0,
+      "fees": 0.033610162122423945
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-19T00:51:40.930648+00:00"
+}
