@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261222T025149Z_c23ccd3435",
+  "day": "2026-10-23",
+  "strategy_id": "S07_pullback_long",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 97759.77945277347,
+  "cash": 86426.99949977054,
+  "gross_exposure": 11332.77995300293,
+  "dd_from_peak": -0.027093636744153327,
+  "n_positions": 2,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 28.0,
+  "fees": 0.6405011521487509,
+  "slippage_est": 145.7683832061276,
+  "turnover": 11332.77995300293,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-10-23T15:45:00+00:00",
+      "ticker": "AMZN",
+      "side": "sell",
+      "qty": 22.0,
+      "price": 247.85119750473092,
+      "commission": 1.0,
+      "fees": 0.04727381076083264
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-22T02:51:53.562232+00:00"
+}

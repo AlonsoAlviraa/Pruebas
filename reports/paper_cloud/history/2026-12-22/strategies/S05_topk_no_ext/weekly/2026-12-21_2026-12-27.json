@@ -1,0 +1,36 @@
+{
+  "run_id": "paper_20261222T025135Z_326a1c40ed",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "strategy_id": "S05_topk_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "days": 1,
+  "start_equity": 100473.42870115995,
+  "end_equity": 100473.42870115995,
+  "week_return": 0.0,
+  "max_dd": 0.0,
+  "rolling_sharpe_approx": null,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 36.0,
+  "fees": 0.932295020821537,
+  "slippage_est": 196.46951016923157,
+  "turnover": 0.0,
+  "cost_drag_bps": 23.23,
+  "n_kill_events": 0,
+  "n_rejects": 0,
+  "micro_trade_pct": 0.0,
+  "flags": [],
+  "daily": [
+    {
+      "day": "2026-12-21",
+      "equity": 100473.42870115995,
+      "dd_from_peak": -0.011306766621379749,
+      "n_fills": 0,
+      "commission": 36.0
+    }
+  ],
+  "generated_at": "2026-12-22T02:51:41.490869+00:00"
+}

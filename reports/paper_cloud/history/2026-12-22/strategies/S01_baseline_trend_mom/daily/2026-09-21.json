@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261222T025111Z_682b3839eb",
+  "day": "2026-09-21",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 99675.67987657258,
+  "cash": 85356.10977769563,
+  "gross_exposure": 14319.570098876953,
+  "dd_from_peak": -0.02177493150253762,
+  "n_positions": 5,
+  "n_fills": 2,
+  "n_buys": 1,
+  "n_sells": 1,
+  "commission": 73.0,
+  "fees": 0.8394664222891964,
+  "slippage_est": 186.81876781403938,
+  "turnover": 14319.570098876953,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-09-21T09:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "buy",
+      "qty": 13.0,
+      "price": 223.0737666277254,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-09-21T15:45:00+00:00",
+      "ticker": "XOM",
+      "side": "sell",
+      "qty": 18.0,
+      "price": 158.9221916343419,
+      "commission": 1.0,
+      "fees": 0.025872795595345235
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-22T02:51:17.600924+00:00"
+}
