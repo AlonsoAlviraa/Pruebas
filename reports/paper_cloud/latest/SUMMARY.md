@@ -1,4 +1,4 @@
-# Paper cloud multi-strategy — `2026-12-22`
+# Paper cloud multi-strategy — `2026-12-23`
 
 **Window:** 2026-04-06 → 2026-12-21 · **Capital:** VIRTUAL $100,000 · **mode:** paper
 
@@ -20,8 +20,8 @@ Free cloud batch (GitHub Actions). Not financial advice.
 | 6 | `S02_no_extension` | `no_extension` | 0.01% | -11.00% | 39.3% | 1.02 | 28 | 28 | no |
 | 7 | `S04_qqq_gate` | `qqq_gate` | -1.11% | -12.12% | 39.0% | 0.80 | 41 | 41 | no |
 | 8 | `S01_baseline_trend_mom` | `trend_mom` | -1.24% | -12.25% | 37.5% | 0.75 | 48 | 48 | no |
-| 9 | `S03_pullback` | `pullback` | -1.45% | -12.46% | 22.7% | 0.60 | 22 | 22 | no |
-| 10 | `S07_pullback_long` | `combined_v2` | -2.48% | -13.49% | 33.3% | 0.29 | 15 | 15 | no |
+| 9 | `S03_pullback` | `pullback` | -1.56% | -12.57% | 22.7% | 0.58 | 22 | 22 | no |
+| 10 | `S07_pullback_long` | `combined_v2` | -2.43% | -13.44% | 33.3% | 0.30 | 15 | 15 | no |
 
 ## Exit reasons (per strategy)
 
@@ -31,7 +31,7 @@ Free cloud batch (GitHub Actions). Not financial advice.
 - `S02_no_extension`: stop=19, time_stop=9
 - `S04_qqq_gate`: stop=27, time_stop=14
 - `S01_baseline_trend_mom`: stop=32, time_stop=16
-- `S03_pullback`: stop=16, time_stop=6
+- `S03_pullback`: stop=17, time_stop=5
 - `S07_pullback_long`: stop=11, time_stop=4
 
 ## Data sources
@@ -52,4 +52,4 @@ Free cloud batch (GitHub Actions). Not financial advice.
 See `strategies/<id>/dashboard.html`, `daily/`, and `closed_trades.csv`.
 
 ---
-_Generated 2026-12-22T02:52:05.539641+00:00 · paper only_
+_Generated 2026-12-23T01:39:55.053936+00:00 · paper only_
