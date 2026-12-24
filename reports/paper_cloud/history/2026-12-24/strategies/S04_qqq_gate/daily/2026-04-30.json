@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261224T014619Z_394e640211",
+  "day": "2026-04-30",
+  "strategy_id": "S04_qqq_gate",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101015.97067001509,
+  "cash": 84599.7506382768,
+  "gross_exposure": 16416.22003173828,
+  "dd_from_peak": -0.004700815340295983,
+  "n_positions": 4,
+  "n_fills": 2,
+  "n_buys": 0,
+  "n_sells": 2,
+  "commission": 10.0,
+  "fees": 0.10059410148641472,
+  "slippage_est": 34.54396859604239,
+  "turnover": 16416.22003173828,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-04-30T15:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "sell",
+      "qty": 21.0,
+      "price": 200.35443657669322,
+      "commission": 1.0,
+      "fees": 0.03714554534488446
+    },
+    {
+      "ts": "2026-04-30T15:45:00+00:00",
+      "ticker": "META",
+      "side": "sell",
+      "qty": 6.0,
+      "price": 618.3290903445181,
+      "commission": 1.0,
+      "fees": 0.03067579633653687
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-24T01:46:24.387791+00:00"
+}
