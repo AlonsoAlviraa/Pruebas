@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261225T014013Z_83f409a778",
+  "day": "2026-06-25",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100396.31641861281,
+  "cash": 97380.23646255812,
+  "gross_exposure": 3016.0799560546875,
+  "dd_from_peak": -0.013556885101029037,
+  "n_positions": 1,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 39.0,
+  "fees": 0.47958562225238954,
+  "slippage_est": 110.76148296177956,
+  "turnover": 3016.0799560546875,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-06-25T15:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "sell",
+      "qty": 10.0,
+      "price": 275.0323266676205,
+      "commission": 1.0,
+      "fees": 0.023662586133409637
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-25T01:40:18.393562+00:00"
+}
