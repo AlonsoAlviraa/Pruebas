@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261226T013339Z_9fde5e594c",
+  "day": "2026-05-06",
+  "strategy_id": "S10_defensive_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101459.9745734708,
+  "cash": 93209.6746161954,
+  "gross_exposure": 8250.29995727539,
+  "dd_from_peak": 0.0,
+  "n_positions": 2,
+  "n_fills": 2,
+  "n_buys": 1,
+  "n_sells": 1,
+  "commission": 12.0,
+  "fees": 0.18138701302968413,
+  "slippage_est": 37.09554299285432,
+  "turnover": 8250.29995727539,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-05-06T09:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "buy",
+      "qty": 20.0,
+      "price": 200.00993369305624,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-05-06T15:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "sell",
+      "qty": 15.0,
+      "price": 287.3375017616996,
+      "commission": 1.0,
+      "fees": 0.03697050021140395
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-26T01:33:41.020168+00:00"
+}

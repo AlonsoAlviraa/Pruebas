@@ -1,0 +1,55 @@
+{
+  "run_id": "paper_20261226T013339Z_9fde5e594c",
+  "day": "2026-04-30",
+  "strategy_id": "S10_defensive_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101044.08796850625,
+  "cash": 92901.84773413125,
+  "gross_exposure": 8142.240234375,
+  "dd_from_peak": -0.0003351947870138261,
+  "n_positions": 2,
+  "n_fills": 3,
+  "n_buys": 1,
+  "n_sells": 2,
+  "commission": 10.0,
+  "fees": 0.1444165128182802,
+  "slippage_est": 32.10923686581768,
+  "turnover": 8142.240234375,
+  "n_orders": 3,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-04-30T09:45:00+00:00",
+      "ticker": "JPM",
+      "side": "buy",
+      "qty": 13.0,
+      "price": 307.25425874308485,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-04-30T15:45:00+00:00",
+      "ticker": "GOOGL",
+      "side": "sell",
+      "qty": 12.0,
+      "price": 384.56910510068496,
+      "commission": 1.0,
+      "fees": 0.038910634089665753
+    },
+    {
+      "ts": "2026-04-30T15:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "sell",
+      "qty": 21.0,
+      "price": 203.0298499549879,
+      "commission": 1.0,
+      "fees": 0.037595014792437965
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-26T01:33:41.019252+00:00"
+}
