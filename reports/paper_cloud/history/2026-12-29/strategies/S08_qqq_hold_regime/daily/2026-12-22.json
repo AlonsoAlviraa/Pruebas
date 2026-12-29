@@ -1,0 +1,41 @@
+{
+  "run_id": "paper_20261229T035728Z_0b2f7c9f7f",
+  "day": "2026-12-22",
+  "strategy_id": "S08_qqq_hold_regime",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 108831.33839084668,
+  "cash": 5106.88801242871,
+  "gross_exposure": 103724.45037841797,
+  "dd_from_peak": -0.11414218889057115,
+  "n_positions": 1,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 1.0,
+  "fees": 0.0,
+  "slippage_est": 56.90782497363671,
+  "turnover": 103724.45037841797,
+  "n_orders": 0,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [],
+  "positions": [
+    {
+      "run_id": "paper_20261229T035728Z_0b2f7c9f7f",
+      "ticker": "QQQ",
+      "qty": 155.0,
+      "avg_px": 612.2071741133632,
+      "stop": 497.7296722873394,
+      "hard_stop": 397.9346631736861,
+      "opened_at": "2026-04-10T09:45:00+00:00",
+      "bars_held": 181,
+      "meta_json": "{}"
+    }
+  ],
+  "notes": [
+    "Soft de-risk zone: DD from peak \u2265 9%"
+  ],
+  "generated_at": "2026-12-29T03:57:30.654248+00:00"
+}

@@ -1,0 +1,36 @@
+{
+  "run_id": "paper_20261229T035712Z_ead0eacefc",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
+  "strategy_id": "S03_pullback",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "days": 1,
+  "start_equity": 98470.03621765702,
+  "end_equity": 98470.03621765702,
+  "week_return": 0.0,
+  "max_dd": 0.0,
+  "rolling_sharpe_approx": null,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 44.0,
+  "fees": 0.9113064218938651,
+  "slippage_est": 205.33006500293214,
+  "turnover": 0.0,
+  "cost_drag_bps": 25.41,
+  "n_kill_events": 0,
+  "n_rejects": 0,
+  "micro_trade_pct": 0.0,
+  "flags": [],
+  "daily": [
+    {
+      "day": "2026-12-28",
+      "equity": 98470.03621765702,
+      "dd_from_peak": -0.02016961148727303,
+      "n_fills": 0,
+      "commission": 44.0
+    }
+  ],
+  "generated_at": "2026-12-29T03:57:15.418200+00:00"
+}
