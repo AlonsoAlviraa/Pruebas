@@ -1,0 +1,55 @@
+{
+  "run_id": "paper_20261230T020723Z_e045720b84",
+  "day": "2026-05-07",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101154.19585266651,
+  "cash": 94819.85582581104,
+  "gross_exposure": 6334.340026855469,
+  "dd_from_peak": -0.0007756113014985022,
+  "n_positions": 2,
+  "n_fills": 3,
+  "n_buys": 0,
+  "n_sells": 3,
+  "commission": 16.0,
+  "fees": 0.17909319600552928,
+  "slippage_est": 39.316294183123034,
+  "turnover": 6334.340026855469,
+  "n_orders": 3,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-05-07T15:45:00+00:00",
+      "ticker": "AMZN",
+      "side": "sell",
+      "qty": 12.0,
+      "price": 271.00730978556805,
+      "commission": 1.0,
+      "fees": 0.028008701739414534
+    },
+    {
+      "ts": "2026-05-07T15:45:00+00:00",
+      "ticker": "JPM",
+      "side": "sell",
+      "qty": 9.0,
+      "price": 306.08622054132627,
+      "commission": 1.0,
+      "fees": 0.02353220787897549
+    },
+    {
+      "ts": "2026-05-07T15:45:00+00:00",
+      "ticker": "GOOGL",
+      "side": "sell",
+      "qty": 9.0,
+      "price": 397.7511941290014,
+      "commission": 1.0,
+      "fees": 0.030132085977288097
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-30T02:07:29.622367+00:00"
+}

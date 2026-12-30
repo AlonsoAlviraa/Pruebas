@@ -1,0 +1,39 @@
+{
+  "run_id": "paper_20261230T020800Z_7e3cd81cad",
+  "day": "2026-09-01",
+  "strategy_id": "S08_qqq_hold_regime",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 114791.09028412668,
+  "cash": 5106.888013618867,
+  "gross_exposure": 109684.20227050781,
+  "dd_from_peak": -0.04944112550020596,
+  "n_positions": 1,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 1.0,
+  "fees": 0.0,
+  "slippage_est": 56.90782378348331,
+  "turnover": 109684.20227050781,
+  "n_orders": 0,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [],
+  "positions": [
+    {
+      "run_id": "paper_20261230T020800Z_7e3cd81cad",
+      "ticker": "QQQ",
+      "qty": 155.0,
+      "avg_px": 612.2071741056848,
+      "stop": 497.71413795965293,
+      "hard_stop": 397.9346631686951,
+      "opened_at": "2026-04-10T09:45:00+00:00",
+      "bars_held": 181,
+      "meta_json": "{}"
+    }
+  ],
+  "notes": [],
+  "generated_at": "2026-12-30T02:08:03.125315+00:00"
+}

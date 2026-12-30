@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261230T020734Z_7c4cb58a76",
+  "day": "2026-07-31",
+  "strategy_id": "S03_pullback",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 98201.84564490625,
+  "cash": 92916.88556189844,
+  "gross_exposure": 5284.9600830078125,
+  "dd_from_peak": -0.022195708989589114,
+  "n_positions": 1,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 23.0,
+  "fees": 0.4474392239452075,
+  "slippage_est": 116.71128299030971,
+  "turnover": 5284.9600830078125,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-07-31T15:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "sell",
+      "qty": 17.0,
+      "price": 304.32229916263583,
+      "commission": 1.0,
+      "fees": 0.04420983268611847
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-30T02:07:38.713205+00:00"
+}

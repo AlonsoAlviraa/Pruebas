@@ -1,4 +1,4 @@
-# Paper cloud multi-strategy — `2026-12-29`
+# Paper cloud multi-strategy — `2026-12-30`
 
 **Window:** 2026-04-10 → 2026-12-28 · **Capital:** VIRTUAL $100,000 · **mode:** paper
 
@@ -20,8 +20,8 @@ Free cloud batch (GitHub Actions). Not financial advice.
 | 6 | `S05_topk_no_ext` | `no_extension` | 0.27% | -8.43% | 47.1% | 1.10 | 17 | 17 | no |
 | 7 | `S01_baseline_trend_mom` | `trend_mom` | -1.44% | -10.14% | 36.2% | 0.70 | 47 | 47 | no |
 | 8 | `S04_qqq_gate` | `qqq_gate` | -1.48% | -10.19% | 38.1% | 0.75 | 42 | 42 | no |
-| 9 | `S03_pullback` | `pullback` | -1.53% | -10.23% | 22.7% | 0.58 | 22 | 22 | no |
-| 10 | `S07_pullback_long` | `combined_v2` | -2.37% | -11.07% | 33.3% | 0.30 | 15 | 15 | no |
+| 9 | `S03_pullback` | `pullback` | -1.57% | -10.28% | 22.7% | 0.58 | 22 | 22 | no |
+| 10 | `S07_pullback_long` | `combined_v2` | -2.56% | -11.26% | 33.3% | 0.28 | 15 | 15 | no |
 
 ## Exit reasons (per strategy)
 
@@ -52,4 +52,4 @@ Free cloud batch (GitHub Actions). Not financial advice.
 See `strategies/<id>/dashboard.html`, `daily/`, and `closed_trades.csv`.
 
 ---
-_Generated 2026-12-29T03:57:38.559399+00:00 · paper only_
+_Generated 2026-12-30T02:08:10.335912+00:00 · paper only_
