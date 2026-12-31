@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261231T015324Z_eef68ddda4",
+  "day": "2026-11-02",
+  "strategy_id": "S05_topk_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100955.04691760821,
+  "cash": 94307.25698535723,
+  "gross_exposure": 6647.789932250977,
+  "dd_from_peak": -0.01114378005361738,
+  "n_positions": 1,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 35.0,
+  "fees": 0.8809634218440816,
+  "slippage_est": 201.39629059752542,
+  "turnover": 6647.789932250977,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-11-02T15:45:00+00:00",
+      "ticker": "MSFT",
+      "side": "sell",
+      "qty": 11.0,
+      "price": 508.0840488451039,
+      "commission": 1.0,
+      "fees": 0.046537396298369144
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-31T01:53:26.399205+00:00"
+}

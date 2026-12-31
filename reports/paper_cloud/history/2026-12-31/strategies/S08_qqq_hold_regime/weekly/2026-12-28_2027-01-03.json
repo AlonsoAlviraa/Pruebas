@@ -1,0 +1,43 @@
+{
+  "run_id": "paper_20261231T015329Z_8e5824d1a3",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
+  "strategy_id": "S08_qqq_hold_regime",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "days": 2,
+  "start_equity": 110666.76186649385,
+  "end_equity": 110054.509974404,
+  "week_return": -0.005532391856088226,
+  "max_dd": -0.005532391856088226,
+  "rolling_sharpe_approx": null,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 2.0,
+  "fees": 0.0,
+  "slippage_est": 113.37702384822592,
+  "turnover": 209775.4428100586,
+  "cost_drag_bps": 10.43,
+  "n_kill_events": 0,
+  "n_rejects": 0,
+  "micro_trade_pct": 0.0,
+  "flags": [],
+  "daily": [
+    {
+      "day": "2026-12-28",
+      "equity": 110666.76186649385,
+      "dd_from_peak": -0.10187816146704565,
+      "n_fills": 0,
+      "commission": 1.0
+    },
+    {
+      "day": "2026-12-29",
+      "equity": 110054.509974404,
+      "dd_from_peak": -0.10684692341232027,
+      "n_fills": 0,
+      "commission": 1.0
+    }
+  ],
+  "generated_at": "2026-12-31T01:53:30.665007+00:00"
+}

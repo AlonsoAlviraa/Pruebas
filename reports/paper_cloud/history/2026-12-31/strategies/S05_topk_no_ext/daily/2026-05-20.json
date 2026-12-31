@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20261231T015324Z_eef68ddda4",
+  "day": "2026-05-20",
+  "strategy_id": "S05_topk_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101854.48586202014,
+  "cash": 89568.59590840686,
+  "gross_exposure": 12285.889953613281,
+  "dd_from_peak": -0.002333761913864363,
+  "n_positions": 2,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 8.0,
+  "fees": 0.16244839739554723,
+  "slippage_est": 40.85045919370924,
+  "turnover": 12285.889953613281,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-05-20T15:45:00+00:00",
+      "ticker": "GOOGL",
+      "side": "sell",
+      "qty": 18.0,
+      "price": 388.67665322341134,
+      "commission": 1.0,
+      "fees": 0.05895743806417123
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-31T01:53:26.376538+00:00"
+}

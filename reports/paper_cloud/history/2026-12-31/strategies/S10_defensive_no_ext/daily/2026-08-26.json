@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20261231T015331Z_febb6bfd51",
+  "day": "2026-08-26",
+  "strategy_id": "S10_defensive_no_ext",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101266.81558656668,
+  "cash": 97504.81558656668,
+  "gross_exposure": 3762.0,
+  "dd_from_peak": -0.00720913172572335,
+  "n_positions": 1,
+  "n_fills": 2,
+  "n_buys": 0,
+  "n_sells": 2,
+  "commission": 29.0,
+  "fees": 0.488440983349629,
+  "slippage_est": 100.49477471081389,
+  "turnover": 3762.0,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-08-26T15:45:00+00:00",
+      "ticker": "XOM",
+      "side": "sell",
+      "qty": 26.0,
+      "price": 157.74719383772114,
+      "commission": 1.0,
+      "fees": 0.037127416318245995
+    },
+    {
+      "ts": "2026-08-26T15:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "sell",
+      "qty": 12.0,
+      "price": 313.2619403696889,
+      "commission": 1.0,
+      "fees": 0.03206514627549013
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2026-12-31T01:53:33.397938+00:00"
+}
