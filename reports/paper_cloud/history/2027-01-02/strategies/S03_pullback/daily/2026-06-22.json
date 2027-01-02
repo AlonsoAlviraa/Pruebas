@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20270102T021035Z_e560aa4a25",
+  "day": "2026-06-22",
+  "strategy_id": "S03_pullback",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 98765.67814446888,
+  "cash": 84261.75825311146,
+  "gross_exposure": 14503.919891357422,
+  "dd_from_peak": -0.016494271797496962,
+  "n_positions": 3,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 11.0,
+  "fees": 0.16332820223473454,
+  "slippage_est": 49.913878841906865,
+  "turnover": 14503.919891357422,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-06-22T15:45:00+00:00",
+      "ticker": "GOOGL",
+      "side": "sell",
+      "qty": 13.0,
+      "price": 343.6938077322135,
+      "commission": 1.0,
+      "fees": 0.0379021560041502
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2027-01-02T02:10:46.272348+00:00"
+}

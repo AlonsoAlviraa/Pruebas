@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20270102T021046Z_e7d6fe7bd6",
+  "day": "2026-08-18",
+  "strategy_id": "S04_qqq_gate",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 99000.98007472347,
+  "cash": 79529.3698147137,
+  "gross_exposure": 19471.610260009766,
+  "dd_from_peak": -0.028602862175637678,
+  "n_positions": 5,
+  "n_fills": 1,
+  "n_buys": 1,
+  "n_sells": 0,
+  "commission": 51.0,
+  "fees": 0.7497473547582484,
+  "slippage_est": 183.65049814828376,
+  "turnover": 19471.610260009766,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-08-18T09:45:00+00:00",
+      "ticker": "AMZN",
+      "side": "buy",
+      "qty": 15.0,
+      "price": 260.7863851009295,
+      "commission": 1.0,
+      "fees": 0.0
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2027-01-02T02:10:59.847103+00:00"
+}

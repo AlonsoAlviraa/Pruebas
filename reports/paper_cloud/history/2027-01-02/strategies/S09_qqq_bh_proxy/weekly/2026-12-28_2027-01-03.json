@@ -1,0 +1,59 @@
+{
+  "run_id": "paper_20270102T021122Z_8e455e8fb6",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
+  "strategy_id": "S09_qqq_bh_proxy",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "days": 4,
+  "start_equity": 107626.9329659079,
+  "end_equity": 105123.68864217743,
+  "week_return": -0.023258530692530255,
+  "max_dd": -0.023258530692530255,
+  "rolling_sharpe_approx": -52.243275888215386,
+  "n_fills": 0,
+  "n_buys": 0,
+  "n_sells": 0,
+  "commission": 4.0,
+  "fees": 0.0,
+  "slippage_est": 234.04694496218326,
+  "turnover": 416258.6965942383,
+  "cost_drag_bps": 22.12,
+  "n_kill_events": 0,
+  "n_rejects": 0,
+  "micro_trade_pct": 0.0,
+  "flags": [
+    "week daily Sharpe approx -52.24 < -1"
+  ],
+  "daily": [
+    {
+      "day": "2026-12-28",
+      "equity": 107626.9329659079,
+      "dd_from_peak": -0.10445505609679995,
+      "n_fills": 0,
+      "commission": 1.0
+    },
+    {
+      "day": "2026-12-29",
+      "equity": 107014.68107381805,
+      "dd_from_peak": -0.10954949734163133,
+      "n_fills": 0,
+      "commission": 1.0
+    },
+    {
+      "day": "2026-12-30",
+      "equity": 106225.73637166961,
+      "dd_from_peak": -0.11611416865166535,
+      "n_fills": 0,
+      "commission": 1.0
+    },
+    {
+      "day": "2026-12-31",
+      "equity": 105123.68864217743,
+      "dd_from_peak": -0.12528411566111286,
+      "n_fills": 0,
+      "commission": 1.0
+    }
+  ],
+  "generated_at": "2027-01-02T02:11:25.093429+00:00"
+}

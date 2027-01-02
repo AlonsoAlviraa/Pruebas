@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20270102T021014Z_721702084a",
+  "day": "2026-10-30",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 98348.40371269263,
+  "cash": 92742.85384696997,
+  "gross_exposure": 5605.549865722656,
+  "dd_from_peak": -0.028895705478845568,
+  "n_positions": 2,
+  "n_fills": 2,
+  "n_buys": 0,
+  "n_sells": 2,
+  "commission": 92.0,
+  "fees": 1.0889798383702805,
+  "slippage_est": 239.29068442830842,
+  "turnover": 5605.549865722656,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-10-30T15:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "sell",
+      "qty": 8.0,
+      "price": 344.42322551321286,
+      "commission": 1.0,
+      "fees": 0.02337108643284562
+    },
+    {
+      "ts": "2026-10-30T15:45:00+00:00",
+      "ticker": "NVDA",
+      "side": "sell",
+      "qty": 13.0,
+      "price": 208.6056982172426,
+      "commission": 1.0,
+      "fees": 0.02385299261459323
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2027-01-02T02:10:26.892305+00:00"
+}

@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20270102T021108Z_c6f1ede344",
+  "day": "2026-04-30",
+  "strategy_id": "S06_combined_v1",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 99298.0883395164,
+  "cash": 87377.01799649882,
+  "gross_exposure": 11921.070343017578,
+  "dd_from_peak": -0.010151850880697588,
+  "n_positions": 2,
+  "n_fills": 2,
+  "n_buys": 0,
+  "n_sells": 2,
+  "commission": 6.0,
+  "fees": 0.09224099110139727,
+  "slippage_est": 31.906903619156537,
+  "turnover": 11921.070343017578,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-04-30T15:45:00+00:00",
+      "ticker": "MSFT",
+      "side": "sell",
+      "qty": 14.0,
+      "price": 403.5904457435769,
+      "commission": 1.0,
+      "fees": 0.04752612992328061
+    },
+    {
+      "ts": "2026-04-30T15:45:00+00:00",
+      "ticker": "META",
+      "side": "sell",
+      "qty": 9.0,
+      "price": 600.2897385849537,
+      "commission": 1.0,
+      "fees": 0.04471486117811667
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2027-01-02T02:11:15.481131+00:00"
+}

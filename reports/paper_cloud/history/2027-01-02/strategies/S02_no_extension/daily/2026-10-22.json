@@ -1,0 +1,37 @@
+{
+  "run_id": "paper_20270102T021026Z_80ffaf7e3d",
+  "day": "2026-10-22",
+  "strategy_id": "S02_no_extension",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 99199.35500737983,
+  "cash": 87666.70487615424,
+  "gross_exposure": 11532.650131225586,
+  "dd_from_peak": -0.01276593647360691,
+  "n_positions": 3,
+  "n_fills": 1,
+  "n_buys": 0,
+  "n_sells": 1,
+  "commission": 45.0,
+  "fees": 0.6915076860963095,
+  "slippage_est": 156.0131790689217,
+  "turnover": 11532.650131225586,
+  "n_orders": 1,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-10-22T15:45:00+00:00",
+      "ticker": "AMZN",
+      "side": "sell",
+      "qty": 15.0,
+      "price": 247.99713962868032,
+      "commission": 1.0,
+      "fees": 0.03224965675544164
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2027-01-02T02:10:35.061815+00:00"
+}

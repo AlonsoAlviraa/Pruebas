@@ -1,0 +1,46 @@
+{
+  "run_id": "paper_20270102T021108Z_c6f1ede344",
+  "day": "2026-05-26",
+  "strategy_id": "S06_combined_v1",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 100102.66416719531,
+  "cash": 100102.66416719531,
+  "gross_exposure": 0.0,
+  "dd_from_peak": -0.005886657268339146,
+  "n_positions": 0,
+  "n_fills": 2,
+  "n_buys": 0,
+  "n_sells": 2,
+  "commission": 12.0,
+  "fees": 0.3062801574705035,
+  "slippage_est": 71.4638549325096,
+  "turnover": 12522.474966389458,
+  "n_orders": 2,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-05-26T15:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "sell",
+      "qty": 22.0,
+      "price": 308.1449852178476,
+      "commission": 1.0,
+      "fees": 0.05788551739834117
+    },
+    {
+      "ts": "2026-05-26T15:45:00+00:00",
+      "ticker": "XOM",
+      "side": "sell",
+      "qty": 38.0,
+      "price": 151.13908662096873,
+      "commission": 1.0,
+      "fees": 0.05225428233277449
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2027-01-02T02:11:15.487430+00:00"
+}

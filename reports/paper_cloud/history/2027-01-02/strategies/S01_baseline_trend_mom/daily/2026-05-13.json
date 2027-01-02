@@ -1,0 +1,55 @@
+{
+  "run_id": "paper_20270102T021014Z_721702084a",
+  "day": "2026-05-13",
+  "strategy_id": "S01_baseline_trend_mom",
+  "mode": "paper",
+  "capital_label": "VIRTUAL",
+  "equity": 101138.86970216724,
+  "cash": 92187.47965700123,
+  "gross_exposure": 8951.390045166016,
+  "dd_from_peak": 0.0,
+  "n_positions": 3,
+  "n_fills": 3,
+  "n_buys": 2,
+  "n_sells": 1,
+  "commission": 17.0,
+  "fees": 0.17872380331208834,
+  "slippage_est": 40.83188980567118,
+  "turnover": 8951.390045166016,
+  "n_orders": 3,
+  "n_rejects": 0,
+  "n_kill_events": 0,
+  "reject_reasons": {},
+  "fills": [
+    {
+      "ts": "2026-05-13T09:45:00+00:00",
+      "ticker": "GOOGL",
+      "side": "buy",
+      "qty": 7.0,
+      "price": 385.8313679201715,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-05-13T09:45:00+00:00",
+      "ticker": "AMZN",
+      "side": "buy",
+      "qty": 11.0,
+      "price": 264.58865231954223,
+      "commission": 1.0,
+      "fees": 0.0
+    },
+    {
+      "ts": "2026-05-13T15:45:00+00:00",
+      "ticker": "AAPL",
+      "side": "sell",
+      "qty": 11.0,
+      "price": 298.69067149046253,
+      "commission": 1.0,
+      "fees": 0.028110779091160703
+    }
+  ],
+  "positions": [],
+  "notes": [],
+  "generated_at": "2027-01-02T02:10:26.844389+00:00"
+}
